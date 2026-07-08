@@ -1,0 +1,6 @@
+@use "./mixin" as *;
+
+@include font("geist-mono-v6-latin", regular);
+@include font("geist-mono-v6-latin", 500);
+@include font("geist-mono-v6-latin", 600);
+@include font("tilt-warp-v18-latin", regular);

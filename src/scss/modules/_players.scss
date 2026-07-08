@@ -1,0 +1,79 @@
+@use '../variables' as *;
+
+.players {
+    background-color: $main;
+    padding: 100px 0;
+
+    &__container {
+
+    }
+
+    &__title {
+        font-family: $second-family;
+        font-weight: 400;
+        font-size: 100px;
+        line-height: 0.89;
+        letter-spacing: -0.05em;
+        text-transform: uppercase;
+        text-align: center;
+    }
+
+    &__list {
+        padding-top: 180px;
+
+    }
+
+}
+
+
+.player {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: center;
+    
+
+    &__item {
+        padding: 10px;
+        background-color: rgba(255, 255, 255, .1);
+        position: relative;
+        height: 415px;
+        width: 100%;
+    }
+
+    &__img {
+        position: absolute;
+        bottom: 60px;
+        left: 0;
+        right: 0;
+        margin: 0 auto;
+    }
+
+    &__decription {
+        position: absolute;
+        bottom: 24px;
+        left: 20px;
+        right: 20px;
+        padding: 24px 20px;
+        
+        background-color: $secondary;
+        color: $main;
+        
+    }
+
+    &__name {
+        font-family: $second-family;
+        font-weight: 400;
+        font-size: 36px;
+        line-height: 0.83;
+        letter-spacing: -0.01em;
+        margin-bottom: 10px;
+    }
+
+    &__text {
+        font-weight: 400;
+        color: rgba(25, 25, 25, 0.43);
+        font-size: 18px;
+    }
+
+}

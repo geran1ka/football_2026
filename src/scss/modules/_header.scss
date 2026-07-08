@@ -1,0 +1,22 @@
+@use "../variables" as *;
+@use "../fonts" as *;
+
+.header {
+  background-color: $main;
+
+  &__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 0;
+  }
+
+
+  &__menu {
+
+  }
+
+}
+
+
+
