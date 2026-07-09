@@ -1,22 +1,29 @@
+$desktop-bg: 1760px;
 $desktop: 1440px;
 $laptop: 1024px;
 $tablet: 768px;
-$mobile: 375px;
+$mobile: 600px;
+
+@mixin desktop-bg {
+  @media (max-width: $desktop-bg) {
+    @content;
+  }
+}
 
 @mixin desktop {
-  @media (min-width: $desktop) {
+  @media (max-width: $desktop) {
     @content;
   }
 }
 
 @mixin laptop {
-  @media (min-width: $laptop) {
+  @media (max-width: $laptop) {
     @content;
   }
 }
 
 @mixin tablet {
-  @media (min-width: $tablet) {
+  @media (max-width: $tablet) {
     @content;
   }
 }

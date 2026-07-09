@@ -1,4 +1,5 @@
 @use '../variables' as *;
+@use '../mixin' as *;
 
 .atmosphere {
     background-image: url('/img/atmosphere-bg.jpg');
@@ -28,6 +29,11 @@
         backdrop-filter: blur(12px);
         background: rgba(11, 13, 19, 0.3);
 
+        @include mobile {
+            max-width: 569px;
+            padding: 20px;
+        }
+
     }
     
     &__title {
@@ -39,6 +45,15 @@
         text-transform: uppercase;
         text-align: center;
         color: $primary-light;
+
+        @include laptop {
+            font-size: 64px;
+            line-height: 1;
+        }
+
+        @include mobile {
+            font-size: 48px;
+        }
     }
     
     &__text {
@@ -53,10 +68,19 @@
         padding: 20px 0px 0px;
         max-width: 1710px;
         width: 100%;
+        
+
+        @include tablet {
+            flex-wrap: wrap;
+            gap: 20px 0;
+            text-align: center;
+        }
     }
     
     &__item {
-
+        @include tablet {
+            max-width: 45%;
+        }
     }
     
     &__link {

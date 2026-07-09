@@ -1,4 +1,5 @@
 @use '../variables' as *;
+@use '../mixin' as *;
 
 .slider {
     padding-top: 100px;
@@ -39,6 +40,10 @@
     justify-content: center;
     align-items: center;
     z-index: 10;
+
+    @include laptop {
+        display: none;
+    }
 }
 
 
@@ -51,12 +56,24 @@
     align-items: center;
     padding: 80px 0;
 
+    @include tablet {
+        flex-wrap: wrap;
+    }
+
     &__img {
         border-radius: 26px;
+
+        @include mobile {
+            max-width: 100%;
+        }
     }
     &__box {
         max-width: 694px;
         color: $secondary;
+
+        @include tablet {
+            max-width: 500px;
+        }
 
         & p {
             margin-bottom: 22px;
@@ -91,4 +108,8 @@
     color: $secondary !important;
     display: inline-flex;
     justify-content: flex-end;
+
+    @include laptop {
+        justify-content: center;
+    }
 }

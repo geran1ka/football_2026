@@ -1,12 +1,11 @@
 @use '../variables' as *;
+@use '../mixin' as *;
 
 .players {
     background-color: $main;
     padding: 100px 0;
 
-    &__container {
 
-    }
 
     &__title {
         font-family: $second-family;
@@ -16,10 +15,22 @@
         letter-spacing: -0.05em;
         text-transform: uppercase;
         text-align: center;
+
+    @include laptop {
+        font-size: 64px;
+        line-height: 1;
+    }
+
+    @include mobile {
+        font-size: 48px;
+        line-height: 1;
+    }
+    
     }
 
     &__list {
         padding-top: 180px;
+
 
     }
 
@@ -31,6 +42,11 @@
     gap: 20px;
     justify-content: space-between;
     align-items: center;
+
+    @include desktop-bg {
+        flex-wrap: wrap;
+        gap: 160px 20px;
+    }
     
 
     &__item {
@@ -39,6 +55,14 @@
         position: relative;
         height: 415px;
         width: 100%;
+
+        @include desktop-bg {
+            width: calc(50% - 20px);
+        }
+
+        @include tablet {
+            width: 100%;
+        }
     }
 
     &__img {
@@ -47,6 +71,10 @@
         left: 0;
         right: 0;
         margin: 0 auto;
+
+        @include mobile {
+            max-width: 100%;
+        }
     }
 
     &__decription {
@@ -59,6 +87,10 @@
         background-color: $secondary;
         color: $main;
         
+        @include mobile {
+            left: 10px;
+            right: 10px;
+        }
     }
 
     &__name {

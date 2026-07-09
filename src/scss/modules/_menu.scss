@@ -1,10 +1,79 @@
+@use '../mixin' as *;
+@use '../variables' as *;
+
 .menu {
+    
+
+
+    &__btn {
+        display: none;
+
+        @include tablet {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 28px;
+            width: 40px;
+            position: relative;
+            z-index: 20;
+        }
+
+        & span {
+            background-color: rgba(255, 255, 255, .1);
+            height: 3px;
+            width: 100%;
+
+            transition: transform $transition;
+        }
+
+        &_active {
+
+            justify-content: center;
+            
+
+            & span:first-child {
+                transform: rotate(-45deg) translate(-10%, -10%);
+            }
+
+            & span:nth-child(2) {
+                transform: scale(0);
+            }
+
+            & span:last-child {
+                transform: rotate(45deg) translate(-10%, -10%);
+            }
+        }
+    }
+
     &__list {
         display: flex;
         gap: 5px;
+
+        @include tablet {
+            transform: translateY(-100%);
+            display: flex;
+            position: absolute;
+            background-color: $main;
+            top: 0;
+            right: 0;
+            left: 0;
+            bottom: 0;
+            padding-top: 150px;
+            flex-direction: column;
+            align-items: center;
+
+            transition: transform .5s ease-in-out;
+        }
+
+        &_active {
+            @include tablet {
+                transform: translateY(0);
+            }
+        }
     }
 
     &__item {
+        width: 80%
     }
 
     &__link {
@@ -15,6 +84,21 @@
         font-size: 16px;
         line-height: 1;
         text-transform: uppercase;
+        transition: color $transition, background-color $transition, transform $transition;
+
+        @include tablet {
+            width: 100%;
+            text-align: center;
+
+            &:hover {
+                background-color: $secondary;
+                color: $main;
+            }
+
+            &:active {
+                transform: scaleX(0.9);
+            }
+        }
     }
 }
 

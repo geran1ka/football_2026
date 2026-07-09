@@ -1,3 +1,5 @@
+@use './mixin' as *;
+
 $main: #191919;
 $main-light: #b6b6b8;
 $secondary: #fff;
@@ -13,4 +15,5 @@ $second-family: "tilt-warp-v18-latin", sans-serif;
 $font-size: 20px;
 
 $transition: 0.24s ease-in-out;
+
 

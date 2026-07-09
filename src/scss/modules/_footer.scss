@@ -1,28 +1,45 @@
 @use '../variables' as *;
+@use '../mixin' as *;
 
 .footer {
     background-color: $main;
     padding-top: 40px;
     padding-bottom: 80px;
 
+        @include laptop {
+            padding: 40px 0;   
+        }
+
     .footer__container {
         display: flex;
         flex-direction: column;
         gap: 13px;
+
+
     }
 
     .footer__top {
         display: flex;
         justify-content: space-between;
+
+        @include laptop {
+            justify-content: center;
+        }
     }
 
     .footer__menu {
-
+        @include laptop {
+            display: none;    
+        }
     }
 
     .footer__copy {
         font-size: 13px;
         line-height: 1.62;
         color: rgba(214, 241, 202, 0.7);
+
+        @include laptop {
+            text-align: center;
+        }
     }
 }

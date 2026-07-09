@@ -1,4 +1,5 @@
 @use '../variables' as *;
+@use '../mixin' as *;
 
 .next-match {
     background-image: url('/img/next-bg.jpg');
@@ -26,6 +27,15 @@
         letter-spacing: -0.05em;
         text-transform: uppercase;
         text-align: center;
+        
+        @include laptop {
+            font-size: 64px;
+            line-height: 1;
+        }
+
+        @include mobile {
+            font-size: 48px;
+        } 
 
     }
     &__text {

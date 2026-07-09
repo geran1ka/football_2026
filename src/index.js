@@ -26,3 +26,12 @@ const swiper = new Swiper('.swiper', {
     prevEl: '.slider-button-prev',
   },
 });
+
+const menuBtn = document.querySelector('.menu__btn');
+const menuList = document.querySelector('.menu__list');
+
+menuBtn.addEventListener('click', () => {
+  menuList.classList.toggle('menu__list_active');
+  menuBtn.classList.toggle('menu__btn_active');
+  console.log('click');
+});

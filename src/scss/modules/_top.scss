@@ -1,4 +1,5 @@
 @use "../variables" as *;
+@use '../mixin' as *;
 
 .top {
     background-image: url("/img/top-bg.jpg");
@@ -32,6 +33,10 @@
         line-height: 1.07;
         letter-spacing: -0.04em;
         text-transform: uppercase;
+
+        @include laptop {
+            font-size: 84px;
+        }
     }
 
     &__text {
