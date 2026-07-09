@@ -1,0 +1,38 @@
+@use '../variables' as *;
+
+.next-match {
+    background-image: url('/img/next-bg.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: top center;
+    padding: 237px 0;
+
+    &__container {
+        display: flex;
+        gap: 40px;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    &__title {
+        max-width: 785px;
+        margin: 0 auto;
+        font-family: $second-family;
+        font-weight: 400;
+        font-size: 100px;
+        line-height: 0.89;
+        letter-spacing: -0.05em;
+        text-transform: uppercase;
+        text-align: center;
+
+    }
+    &__text {
+        max-width: 577px;
+        margin: 0 auto;
+    }
+    &__btn {
+        max-width: 222px;
+    }
+}

@@ -97,3 +97,13 @@ iframe {
   margin: 0 auto;
 }
 
+.btn-primary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px 15px;
+  background-color: $primary;
+  font-size: 16px;
+  color: $secondary;
+}

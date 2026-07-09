@@ -1,7 +1,10 @@
+
 @use './scss/base' as *;
 @use './scss/fonts' as *;
 @use './scss/mixin' as *;
 @use './scss/variables' as *;
+
+
 
 @use './scss/modules/header';
 @use './scss/modules/logo';
@@ -9,4 +12,14 @@
 @use './scss/modules/top.scss';
 @use './scss/modules/event.scss';
 @use './scss/modules/players.scss';
+@use './scss//modules/atmosphere.scss';
+@use './scss/modules/next-match.scss';
+@use './scss//modules/slider.scss';
+
+@use './scss/modules/footer.scss';
 // @import 'normalize.css';
+
+@use 'swiper/css';
+@use 'swiper/css/navigation';
+@use 'swiper/css/pagination';
+

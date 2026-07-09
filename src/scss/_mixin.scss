@@ -49,7 +49,7 @@ $mobile: 375px;
       display: swap;
       sttyle: normal;
     }
-    src: url("../../public/fonts/#{ $name }-#{ $weight }.woff2") format("woff2");
+    src: url("../fonts/#{ $name }-#{ $weight }.woff2") format("woff2");
   }
 }
 

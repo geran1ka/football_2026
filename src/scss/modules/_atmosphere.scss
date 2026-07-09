@@ -1,0 +1,67 @@
+@use '../variables' as *;
+
+.atmosphere {
+    background-image: url('/img/atmosphere-bg.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom center;
+
+    &__containere {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding-top: 40px;
+        padding-bottom: 114px;
+        min-height: 100vh;
+    }
+    
+    &__inner {
+        max-width: 880px;
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        justify-content: center;
+        align-items: center;
+        margin: 0 auto;
+        border-radius: 20px;
+        padding: 20px 44px;
+        backdrop-filter: blur(12px);
+        background: rgba(11, 13, 19, 0.3);
+
+    }
+    
+    &__title {
+        font-family: $second-family;
+        font-weight: 400;
+        font-size: 100px;
+        line-height: 0.89;
+        letter-spacing: -0.05em;
+        text-transform: uppercase;
+        text-align: center;
+        color: $primary-light;
+    }
+    
+    &__text {
+        text-align: center;
+    }
+    
+    &__list {
+        display: flex;
+        justify-content: space-between;
+        align-items: end;
+        border-top: 1px solid rgba(214, 241, 202, 0.2);
+        padding: 20px 0px 0px;
+        max-width: 1710px;
+        width: 100%;
+    }
+    
+    &__item {
+
+    }
+    
+    &__link {
+        color: inherit;
+        line-height: 1.38;
+        text-align: center;
+    }
+}
